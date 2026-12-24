@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { createContext, startTransition, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { advanceDemoTowers, demoTowers, injectDemoFault, resolveDemoFault, triggerDemoDrill } from "../lib/demoData";
 import { buildApiPath, isDemoModeEnabled, resolveWsUrl } from "../lib/runtimeConfig";

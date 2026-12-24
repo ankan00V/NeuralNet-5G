@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import AIProofPanel from "../components/AIProofPanel";
 import AlertFeed from "../components/AlertFeed";

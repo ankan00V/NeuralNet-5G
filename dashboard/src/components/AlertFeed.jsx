@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { startTransition, useEffect, useMemo, useRef, useState } from "react";
 import { formatProbability, sentenceCase } from "../lib/formatters";
 import { buildApiPath } from "../lib/runtimeConfig";

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const clusters = [
   { city: "Delhi NCR", lat: 28.6139, lon: 77.209, operator: "Airtel", profile: "urban_core", cluster: "North" },
   { city: "Mumbai BKC", lat: 19.076, lon: 72.8777, operator: "Jio", profile: "enterprise", cluster: "West" },

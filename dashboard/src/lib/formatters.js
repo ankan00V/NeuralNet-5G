@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export function formatProbability(value = 0) {
   return `${Math.round(value * 100)}%`;
 }

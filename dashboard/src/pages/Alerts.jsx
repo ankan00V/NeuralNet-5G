@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import AlertFeed from "../components/AlertFeed";
 import RecommendationPanel from "../components/RecommendationPanel";
 import { useLiveNetwork } from "../context/WebSocketContext";

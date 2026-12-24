@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 function formatCompactValue(value) {
   return new Intl.NumberFormat("en-IN", {
     notation: "compact",

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useDeferredValue, useMemo, useState } from "react";
 import { useLiveNetwork } from "../context/WebSocketContext";
 import { formatProbability, formatTimestamp, sentenceCase } from "../lib/formatters";

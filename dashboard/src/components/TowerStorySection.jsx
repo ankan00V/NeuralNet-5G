@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { formatProbability } from "../lib/formatters";
